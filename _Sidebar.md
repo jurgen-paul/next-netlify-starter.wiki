@@ -1,0 +1,1 @@
+![_1b99354d-3458-4bde-b1f0-72279f66a094](https://github.com/jurgen-paul/next-netlify-starter/assets/126770103/562c8b79-ba52-4fbf-a1ec-ae47b7d04315)
